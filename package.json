@@ -1,0 +1,13 @@
+{
+  "name": "playwright-project",
+  "version": "1.0.0",
+  "description": "Playwright automation project",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
