@@ -1,0 +1,10 @@
+config/login.local.js
+playwright-report/
+test-results/
+
+# Playwright
+node_modules/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/

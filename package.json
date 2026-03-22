@@ -4,10 +4,20 @@
   "description": "Playwright automation project",
   "main": "index.js",
   "scripts": {
-    "test": "npx playwright test"
+    "test": "npx playwright test",
+    "test:login": "npx playwright test test/login-flow.spec.js",
+    "test:myntra": "npx playwright test test/myntra-cart.spec.js",
+    "test:myntra:sorting": "npx playwright test test/myntra-sorting.spec.js",
+    "test:myntra:autosuggestion": "npx playwright test test/myntra-autosuggestion.spec.js",
+    "test:headed": "npx playwright test test/login-flow.spec.js --headed",
+    "test:report": "npx playwright show-report"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  }
 }
